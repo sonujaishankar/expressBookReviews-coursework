@@ -3,6 +3,7 @@ const jwt = require('jsonwebtoken');
 const session = require('express-session')
 const customer_routes = require('./router/auth_users.js').authenticated;
 const genl_routes = require('./router/general.js').general;
+const book_catalog = require('./router/books_catalog.js');
 
 const app = express();
 const sessionSecret = process.env.SESSION_SECRET || 'local-coursework-session-secret';
@@ -37,6 +38,7 @@ app.use("/customer/auth/*", function auth(req,res,next){
  
 const PORT = Number(process.env.PORT) || 5000;
 
+app.use("/internal/books", book_catalog);
 app.use("/customer", customer_routes);
 app.use("/", genl_routes);
 

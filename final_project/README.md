@@ -12,6 +12,11 @@ The API listens on port 5000 by default. Set `PORT` to change it and set
 user data is stored in memory and resets when the server restarts; this project
 is a learning demo, not a production authentication service.
 
+The public book list and ISBN/author/title searches use Axios to retrieve data
+from the catalog router at `/internal/books`. Set `BOOKS_API_URL` to use a
+compatible catalog service at a different URL. Missing books return `404`;
+catalog service failures return `502`.
+
 ## Endpoints
 
 - `GET /` — list books
