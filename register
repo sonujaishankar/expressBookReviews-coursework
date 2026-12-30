@@ -1,0 +1,6 @@
+Command:
+curl -sS -w "\nHTTP %{http_code}\n" -X POST -H "Content-Type: application/json" -d '{"username":"bookreview_demo_20261230","password":"demo-only-not-a-real-password"}' http://localhost:5000/register
+
+Output:
+{"message":"User successfully registered. Now you can login."}
+HTTP 201

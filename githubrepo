@@ -1,0 +1,9 @@
+Command:
+curl -sS https://api.github.com/repos/sonujaishankar/expressBookReviews-coursework | python -c 'import json,sys; r=json.load(sys.stdin); print(json.dumps({"full_name":r["full_name"],"fork":r["fork"],"parent":r["parent"]["full_name"]},indent=2))'
+
+Output:
+{
+    "full_name":  "sonujaishankar/expressBookReviews-coursework",
+    "fork":  true,
+    "parent":  "ibm-developer-skills-network/expressBookReviews"
+}

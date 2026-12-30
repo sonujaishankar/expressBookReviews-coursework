@@ -1,0 +1,6 @@
+Command:
+curl -sS -b session.cookies -w "\nHTTP %{http_code}\n" -X PUT -H "Content-Type: application/json" -d '{"review":"A thoughtful classic with memorable characters."}' http://localhost:5000/customer/auth/review/1
+
+Output:
+{"message":"Review successfully added.","reviews":{"bookreview_demo_20261230":"A thoughtful classic with memorable characters."}}
+HTTP 200

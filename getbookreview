@@ -1,0 +1,6 @@
+Command:
+curl -sS -w "\nHTTP %{http_code}\n" http://localhost:5000/review/1
+
+Output:
+{}
+HTTP 200
